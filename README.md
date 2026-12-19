@@ -1,16 +1,23 @@
-## Hi there 👋
+# Sumara Sales 👋
 
-<!--
-**sumara-qa/sumara-qa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**QA em formação | Automação de testes com Xphat | Compartilhando projetos e aprendizados**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Sobre mim
+
+Estou em transição para a área de Quality Assurance, com foco em automação de testes. Tenho estudado a ferramenta Xphat e desenvolvido projetos práticos para consolidar o aprendizado.
+
+### O que pratico
+
+- Automação de fluxos de teste
+- Criação de evidências de execução
+- Documentação e organização de projetos de QA
+
+### Projetos
+
+- **[projeto-saucedemo](https://github.com/sumara-qa/projeto-saucedemo)** — automação de testes no site Sauce Demo
+
+### Contacto
+
+Estou aberta a oportunidades de QA e automação. Fale comigo pelo GitHub.
